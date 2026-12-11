@@ -1,0 +1,6 @@
+---
+title: Arsenal fanbase put to rest after 4-2 away loss vs Madrid, more UCL drama
+date: 2026-12-11
+---
+![](https://github.com/user-attachments/assets/a18fa3e3-d463-426b-9fc4-ce6ed76f17cf)
+The last UEFA Champions League matchday concluded on Wednesday, and it brought many shocking scorelines. To start off, Slavia Prague had a surprise win against Bayern Munich, winning 5-3 away. Prague had a 100% conversion rate against Bayern’s third choice keeper, who is most likely getting fired. United shockingly drew to RB Leipzig 1-1 at home, moving up two places, while they are still 19th in the Premier League. Barcelona were triumphant over City 2-1 even with Lamine Yamal out. The main shocker, however, was Real Madrid’s home win versus Arsenal, with Mbappé scoring a brace to win 4-2. The Shallot’s international division asked for a statement from Madrid manager José Mourinho but received no response. “He just walked past us saying curse words,” said one of the reporters. Mbappé’s second goal was deemed Puskas-worthy, bringing Arsenal defender Konsa to the ground in a juke. When asked what he thought of the goal, Jude Bellingham stated to reporters “For the best defense in the world, they’re pretty shit.” More Champions League drama coming next matchday on January 19th.
